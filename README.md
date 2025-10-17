@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hello, I am Mehrshad 👋
 
-<!--
-**MehrshadDev/MehrshadDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🙋 About Me
+I am Mehrshad, an **Android** programmer and **web** developer.
 
-Here are some ideas to get you started:
+## 💻 Skills & Technologies
+<div align="center">
+   <img src="https://iconkadeh.ir/wp-content/uploads/2025/10/Kotlin-Full-Color-Logo-Mark-RGB.png" width="12"> Kotlin &emsp; 
+   <img src="https://iconkadeh.ir/wp-content/uploads/2025/10/jetpack-compose.png" width="20"> Jetpack Compose &emsp;
+   <img src="https://github.com/user-attachments/assets/f1d07561-9cd9-42f0-ad49-586a1e6c1d7a" width="20"> Unity &emsp;
+   <img src="https://github.com/user-attachments/assets/d955c514-4624-4ddf-93f8-9446351ecda5" width="22"> WordPress
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
